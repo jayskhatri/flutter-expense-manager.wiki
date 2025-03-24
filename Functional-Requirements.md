@@ -1,4 +1,4 @@
-# 📌 Functional Requirements for Personal Finance Mobile App
+# 📌 Functional Requirements of Finzee
 🔹 1. Categories Management
 
     Users can create, edit, and delete categories.
